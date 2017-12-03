@@ -1,1 +1,1 @@
-Welcome to the Genius.NET wiki!
+Visit the [website](https://prajjwaldimri.github.io/Genius.NET) for the documentation.
